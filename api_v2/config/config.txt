@@ -1,0 +1,63 @@
+# =============================================
+# CONFIGURACION FARMER SELLING API v2
+# =============================================
+# Este archivo controla cómo la API obtiene los datos.
+# Modificar según el entorno (desarrollo vs producción).
+
+# =============================================
+# FUENTE DE DATOS (IMPORTANTE!)
+# =============================================
+# Opciones:
+#   csv = Lee desde carpeta data/ (CSVs preprocesados) - DESARROLLO
+#   qvd = Lee directamente de QVD en red QlikSense - PRODUCCIÓN
+#
+# Para desarrollo local:
+data_source=csv
+#
+# Para producción (descomentar la siguiente línea y comentar la anterior):
+# data_source=qvd
+
+# =============================================
+# SERVIDOR
+# =============================================
+server=//arsassrvapp5004
+
+# =============================================
+# RUTAS QVD (solo si data_source=qvd)
+# =============================================
+# Precios futuros Matba-Rofex
+qvd_rofex=//qliksense.ar.viterra.online/QlikSense/DATA/RESEARCH/5/QVD/DATA_INDICADOR5_00_MatbaRofex_DETALLES.QVD
+
+# Compras granos MAGyP/DJVE
+qvd_magyp=//qliksense.ar.viterra.online/QlikSense/DATA/RESEARCH/1/QVD/DATA_INDICADOR01_00_DJVEComprasGranos_DETALLE.QVD
+
+# =============================================
+# HOLIDAYS EXCEL (parámetros del modelo)
+# =============================================
+# Ruta en red (producción)
+holidays_network=//arsassrvapp5004/QlikSense/USER FILES/FARMER SELLING/Farmer Selling - Holidays.xlsx
+
+# =============================================
+# UMBRALES DE ALERTAS (monitoreo)
+# =============================================
+# Días máximos de antigüedad de datos antes de alerta
+alert_input_delay_days=45
+
+# Porcentaje máximo de cambio en pronóstico antes de alerta
+alert_forecast_drift_pct=0.20
+
+# =============================================
+# INSTRUCCIONES DE USO
+# =============================================
+# 
+# DESARROLLO LOCAL:
+#   1. Mantener data_source=csv
+#   2. Poner los CSVs en la carpeta data/
+#   3. Ejecutar: python api.py
+#
+# PRODUCCIÓN (SERVIDOR):
+#   1. Cambiar a data_source=qvd
+#   2. Verificar acceso a rutas de red
+#   3. Ejecutar: api.bat
+#
+# =============================================

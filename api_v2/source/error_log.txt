@@ -1,0 +1,34 @@
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\funciones.py:132: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  final = pd.concat([final,base])
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\modelo.py:117: FutureWarning: DataFrame.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  datos_n.fillna(method='ffill', inplace=True)
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\modelo.py:130: FutureWarning: 'M' is deprecated and will be removed in a future version, please use 'ME' instead.
+  df = pd.date_range(start = inicio, end = fin, freq = '1M', name = 'ds').to_frame(index=False)
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\funciones.py:132: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  final = pd.concat([final,base])
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\funciones.py:541: FutureWarning: The behavior of 'isin' with dtype=datetime64[ns] and castable values (e.g. strings) is deprecated. In a future version, these will not be considered matching by isin. Explicitly cast to the appropriate dtype before calling isin instead.
+  resto = pronostico.query('ds not in '+str(lag['fecha'].dt.date.tolist()), engine='python').copy()
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\modelo.py:166: FutureWarning: Series.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  datos_n['ICEA'] = datos_n['ICEA'].fillna(method='bfill')
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\funciones.py:691: FutureWarning: DataFrame.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  X_new.fillna(method='ffill', inplace=True)
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\modelo.py:193: FutureWarning: DataFrame.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  train.fillna(method = 'ffill', inplace=True)
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\modelo.py:194: FutureWarning: DataFrame.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  train.fillna(method = 'bfill', inplace=True)
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\modelo.py:195: FutureWarning: DataFrame.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  test.fillna(method='ffill',inplace=True)
+14:26:20 - cmdstanpy - INFO - Chain [1] start processing
+14:26:21 - cmdstanpy - INFO - Chain [1] done processing
+C:\Users\TALIGENT\miniconda3\Lib\site-packages\prophet\forecaster.py:1872: FutureWarning: 'M' is deprecated and will be removed in a future version, please use 'ME' instead.
+  dates = pd.date_range(
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\modelo.py:225: FutureWarning: DataFrame.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  future.fillna(method='ffill',inplace=True)
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\modelo.py:226: FutureWarning: DataFrame.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  future.fillna(method='bfill',inplace=True)
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\funciones.py:1127: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  output['% Selling yhat'] = output['yhat'].div(total)
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\funciones.py:1129: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  output['% Selling y'] = output['y'].div(total)
+C:\Users\TALIGENT\Documents\antigravity\FS_exploracion\api_v2\source\funciones.py:1148: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  output['version'] = calcula_version()+'- '+cluster[0][-3:]+' - '+cultivo+': '+escenario
